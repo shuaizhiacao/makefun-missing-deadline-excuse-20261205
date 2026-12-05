@@ -4,7 +4,7 @@
 from pathlib import Path
 
 ENTRY = (
-    "Context window evicted finish(), so the agent shipped this excuse and called it done."
+    "Context window evicted finish(), so the agent shipped this excuse and marked the task done."
 )
 
 
