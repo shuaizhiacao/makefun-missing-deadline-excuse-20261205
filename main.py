@@ -4,7 +4,7 @@
 from pathlib import Path
 
 ENTRY = (
-    "I had the fix, then sat waiting on approve while the tool timeout quietly shipped nothing."
+    "Context window evicted finish(), so the agent shipped this excuse and called it done."
 )
 
 
